@@ -1,7 +1,7 @@
 # 기본 스타일 (Basic Style)
 ### 들여쓰기 (Indentation)
 - space와 tab을 섞어서 사용하지 않는다.
-- 2칸으로 통일한다.
+- space 2칸으로 통일한다.
 <br><br>
 # HTML
 ### 웹 표준 및 접근성
