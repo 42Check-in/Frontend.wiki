@@ -4,7 +4,7 @@
 ### 구조
 
 ```
-[<type>] <subject>  # 헤더
+[<type>] <subject>   # 헤더
 <BLANK LINE> 
 <body>               # 본문
 <BLANK LINE>
