@@ -18,7 +18,7 @@
 ### 타입 종류
 > - feat: 새로운 기능
 > - fix: 버그 수정
-> - build: 빌드
+> - build: 빌드 관련 파일
 > - chore: 기타 등등
 > - ci: CI
 > - docs: 문서
