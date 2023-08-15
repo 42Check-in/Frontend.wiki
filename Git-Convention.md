@@ -4,11 +4,11 @@
 ### 구조
 
 ```
-<type>(<scope>): <subject> # 헤더
+[<type>]: <subject>  # 헤더
 <BLANK LINE> 
-<body>                     # 본문
+<body>               # 본문
 <BLANK LINE>
-<footer>                   # 바닥글
+<footer>             # 바닥글
 ```
 
 - `<type>`: 해당 commit의 성격을 나타냅니다.
